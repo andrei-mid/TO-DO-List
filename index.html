@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <h1 id="welcome">Welcome to my TODO List</h1> 
+   <div class="clock">
+    <h1 id="data"></h1>
+    <h2 id="ceas">HH:MM:SS</h2>
+   </div>
+   <div class="lista">
+        <div class="input">
+            <input type="text" id="input" placeholder="Enter a new task">
+        </div>
+        <div class="tasks">
+            <ul>
+            </ul>
+        </div>
+        <div class="controls">
+            <button id="activ">Active</button>
+            <button id="all">All</button>
+            <button id="complet">Compleated</Button>
+        </div>
+   </div>
+   <footer>
+    How to use the app:
+    <ol>
+        <li>Type your new task and press 'ENTER'</li>
+        <li>If you click on it you can mark it as compleated</li>
+        <li>If you click on the ❌ you can delete it</li>
+    </ol>
+   </footer>
+
+   <button id="tema">🌙 Night Mode</button>
+   <script src="./index.js"></script>
+</body>
+</html>
